@@ -1,0 +1,28 @@
+# ── Environment & secrets ─────────────────────────────────────────────────────
+config.json
+.env
+*.env
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+
+# ── PyInstaller build output ──────────────────────────────────────────────────
+build/
+dist/
+*.spec
+
+# ── Playwright browsers (huge — never commit these) ───────────────────────────
+pw-browsers/
+
+# ── OS junk ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── VS Code ───────────────────────────────────────────────────────────────────
+.vscode/

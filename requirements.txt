@@ -1,0 +1,10 @@
+# Free LLM provider — no credit card required
+# Get your free key at: aistudio.google.com
+langchain-google-genai>=2.0.0
+
+# Core
+langgraph>=0.2.0
+langchain-core>=0.3.0
+playwright>=1.44.0
+customtkinter>=5.2.0
+pyinstaller>=6.0.0
